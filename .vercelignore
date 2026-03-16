@@ -1,0 +1,31 @@
+# Deployment
+
+Deployment configuration for Vercel platform.
+
+## Deployment Steps
+
+1. Push code to GitHub repository
+2. Connect repository to Vercel
+3. Configure build settings
+4. Deploy to production
+
+## Environment
+
+- Platform: Vercel
+- Framework: Static Site
+- URL: https://settlement-tool.vercel.app (auto-generated)
+
+## Build Configuration
+
+```json
+{
+  "buildCommand": null,
+  "outputDirectory": "./",
+  "devCommand": null
+}
+```
+
+## Domain
+
+- Free subdomain on vercel.app (auto-generated)
+- Custom domain: optional (future enhancement)
